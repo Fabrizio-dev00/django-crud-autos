@@ -1,0 +1,13 @@
+{% extends 'autos_app/base.html' %}
+
+{% block title %}Eliminar Auto{% endblock %}
+
+{% block content %}
+<h1 class="mb-4">¿Eliminar auto {{ object }}?</h1>
+
+<form method="post">
+    {% csrf_token %}
+    <button type="submit" class="btn btn-danger">Sí, eliminar</button>
+    <a href="{% url 'auto_list' %}" class="btn btn-secondary">Cancelar</a>
+</form>
+{% endblock %}
